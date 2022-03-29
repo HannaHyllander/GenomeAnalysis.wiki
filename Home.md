@@ -10,10 +10,84 @@ The data will be obtained from Uppmax by softlinks from the directory _/proj/gen
 
 ### **PacBio workflow**
 
-The main focus is doing the basic analysis for PacBio. 
+The main focus is doing the basic analysis for PacBio. In this workflow is all the basic analyses included (which are listed in the student manual)
 
-![Genomeanalysis_workflow-PacBio](https://user-images.githubusercontent.com/102215578/160596107-3e20591d-92fd-4687-9dbc-d0ce8ea6d3f6.jpg)
+![Genomeanalysis_workflow-PacBio drawio](https://user-images.githubusercontent.com/102215578/160602568-9a5e06ba-f253-416d-b082-09d221a7b5c7.png)
 
+Information about the different software (note that the time is from previous years):
+
+**Canu**
+
+> Time: ~ 4,5 h (1 core)
+> 
+> Input: FASTA
+> 
+> Output: FASTA
+
+
+**Trinity**
+
+> Time: ~ 5,5 h (2 cores), note that the time is for another paper
+> 
+> Input: FASTA
+> 
+> Output: .qtrim.gz
+
+**MUMmerplot**
+
+> Time: < 5 min (1 core)
+> 
+> Input: Most different types of files
+> 
+> Output: mummer
+
+**Prokka**
+
+> Time: < 5 min (1 core)
+> 
+> Input: FASTA
+> 
+> Output: different, depending on what you want to do
+
+**Blastn**
+
+> Time: < 5 min 
+> 
+> Input: FASTA
+> 
+> Output: FASTA
+
+**BWA**
+
+> Time: ~ 30 min (1 core)
+> 
+> Input: FASTA
+> 
+> Output: FASTQ
+
+**BCFtools**
+
+> Time: ~90 min (1 core)
+> 
+> Input: the genome and BAM-files
+> 
+> Output: fcf format
+
+**HTSeq**
+
+> Time: ~2-7 h (1 core)
+> 
+> Input:
+> 
+> Output:
+
+**DESeq2**
+
+> Time: Variable
+> 
+> Input:
+> 
+> Output:
 
 
 ### **Illumina and Nanopore workflow**
