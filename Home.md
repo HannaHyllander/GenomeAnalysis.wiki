@@ -77,17 +77,17 @@ Information about the different software (note that the time is from previous ye
 
 > Time: ~2-7 h (1 core)
 > 
-> Input:
+> Input: BAM files
 > 
-> Output:
+> Output: BAM files
 
 **DESeq2**
 
 > Time: Variable
 > 
-> Input:
+> Input: matrix or integer value
 > 
-> Output:
+> Output: DESeq2 file
 
 
 ### **Illumina and Nanopore workflow**
