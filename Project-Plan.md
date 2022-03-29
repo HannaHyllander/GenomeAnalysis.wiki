@@ -1,4 +1,4 @@
-# **Project plan**
+## **Introduction**
 
 **What is your aim with the project? What questions do you want to answer with your research?**
 
