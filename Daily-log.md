@@ -11,3 +11,5 @@ Doing quality check for Illumina using FASTAQC
 **2022-04-08**
 
 Doing preprocessing with Illumina reads using Trimmomatic
+
+Evaluation of the assembly of PacBio data with Quast
