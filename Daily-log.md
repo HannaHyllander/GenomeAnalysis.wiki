@@ -12,4 +12,4 @@ Doing quality check for Illumina using FASTAQC
 
 Doing preprocessing with Illumina reads using Trimmomatic
 
-Evaluation of the assembly of PacBio data with Quast
+Evaluation of the assembly of PacBio data with Quast. Used reference genome from NCBI: https://www-ncbi-nlm-nih-gov.ezproxy.its.uu.se/assembly/GCF_001720945.1. 
