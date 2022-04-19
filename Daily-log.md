@@ -17,3 +17,5 @@ Evaluation of the assembly of PacBio data with Quast. Used reference genome from
 **2022-04-19**
 
 Doing annotation of PacBio data using Prokka.
+
+Homology search with Blastn
