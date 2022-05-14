@@ -32,9 +32,13 @@ As it's possible to see the reverse raw data (see Figure 2) have a bad quality s
 
 ## PacBio
 
-The genome assembly was performed by using the software Canu for the Pacbio data. No pre-processing is necessary before using this software because the quality control and trimming is done by the software itself. 
+The genome assembly was performed by using the software Canu for the Pacbio data. No pre-processing is necessary before using this software because the quality control and trimming are done by the software itself. The output file _Efaecium.report_ it's possible to see most of the assembly analysis. In the input data (the raw data) there are 77120 reads with an overlap and 23716 reads with no overlap. Since there are a lot of reads with no overlap, it's good to keep that in mind due to it could affect the result. Because it's the overlapping reads that could be joined together and form contigs.
+In the file Efaecium.contigs.layout.tigInfo we get a list of the contigs, coverage, length, number of reads and other metadata. According the paper they found one chromosome (of ~2 700 000 nt) and six plasmids which should give us seven contigs. However, according to .report file Canu found eight contigs. The size of the largest contig was 2 763 567 nt which matches the size of the chromosome. The coverage of that contig is 34.72, which is also the highest coverage score.
 
 # Assembly evaluation
+
+## Pacbio
+
 
 
 # Annotation
