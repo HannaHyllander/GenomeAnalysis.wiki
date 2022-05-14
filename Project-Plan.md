@@ -12,6 +12,8 @@ The data will be obtained from Uppmax by softlinks from the directory _/proj/gen
 
 The main focus is doing the basic analysis for PacBio. In this workflow is all the basic analyses included (which are listed in the student manual)
 
+For the Illumina RNA or DNA reads I need to do trimming and quality check before and after using the software Trimmomatic (this is done by using FastQC).
+
 ![Genomeanalysis_workflow-PacBio drawio](https://user-images.githubusercontent.com/102215578/160602568-9a5e06ba-f253-416d-b082-09d221a7b5c7.png)
 
 Information about the different software (note that the time is from previous years):
@@ -20,58 +22,41 @@ Information about the different software (note that the time is from previous ye
 
 > Time: ~ 4,5 h (1 core)
 > 
-> Input: FASTA
+> Input: FASTA file (DNA)
 > 
-> Output: FASTA
+> Output: FASTA file (DNA)
 
+**FastQC**
 
-**Trinity**
-
-> Time: ~ 5,5 h (2 cores), note that the time is for another paper
-> 
-> Input: FASTA
-> 
-> Output: .qtrim.gz
-
-**MUMmerplot**
-
-> Time: < 5 min (1 core)
-> 
-> Input: Most different types of files
-> 
-> Output: mummer
+> Time: ~5 min
+>
+> Input: FASTAQ file (DNA)
+>
+> Output: HTML file with quality control
 
 **Prokka**
 
 > Time: < 5 min (1 core)
 > 
-> Input: FASTA
+> Input: FASTA file, .contigs.fasta file from Canu (DNA)
 > 
-> Output: different, depending on what you want to do
+> Output: Annotated FASTA file
 
 **Blastn**
 
 > Time: < 5 min 
 > 
-> Input: FASTA
+> Input: FASTA file, .contigs.fasta file from Canu (DNA) and reference genome from NCBI
 > 
-> Output: FASTA
+> Output: BLAST file
 
 **BWA**
 
 > Time: ~ 30 min (1 core)
 > 
-> Input: FASTA
+> Input: Annotated FASTA file (output from Prokka) and RNA seq files
 > 
-> Output: FASTQ
-
-**BCFtools**
-
-> Time: ~90 min (1 core)
-> 
-> Input: the genome and BAM-files
-> 
-> Output: fcf format
+> Output: BAM and BAM.BAI files
 
 **HTSeq**
 
@@ -79,15 +64,15 @@ Information about the different software (note that the time is from previous ye
 > 
 > Input: BAM files
 > 
-> Output: BAM files
+> Output: Count files
 
 **DESeq2**
 
 > Time: Variable
 > 
-> Input: matrix or integer value
+> Input: HTSeq file
 > 
-> Output: DESeq2 file
+> Output: Table of up- and downregulated genes and volcano plot
 
 
 ### **Illumina and Nanopore workflow**
