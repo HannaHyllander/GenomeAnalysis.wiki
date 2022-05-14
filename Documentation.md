@@ -65,7 +65,11 @@ As it's possible to observe the distribution of the counts varies mainly from 0 
 
 ## DESeq
 
+<img width="473" alt="Screenshot 2022-05-14 at 19 22 16" src="https://user-images.githubusercontent.com/102215578/168442181-6c454e5e-672b-4fa6-a197-7974a9ab3145.png">
 
+_Figure 5: Volcano plot of DeSeq_
+
+The volcano plot shows statistical significance (see figure 5), where the blue dots indicate a p-value lower than 0.05. These genes are statistically significant because it indicates strong evidence against the null hypothesis.
 
  
 
