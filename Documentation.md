@@ -39,6 +39,7 @@ In the file Efaecium.contigs.layout.tigInfo we get a list of the contigs, covera
 
 ## Pacbio
 
+For the assembly evaluation I used Quast, which gives statistics such as N50. The reference genome that was used 
 
 
 # Annotation
