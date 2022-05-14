@@ -53,9 +53,18 @@ To map the RNA-Seq reads I used BWA. I did the analysis for two different types 
 
 # Differential Expression
 
-## Read counting
+## HTSeq
 
 The read counting was performed with HtSeq.
+
+<img width="473" alt="Screenshot 2022-05-14 at 18 55 08" src="https://user-images.githubusercontent.com/102215578/168441415-80e33257-599c-4003-b40e-8fcaa308dfb2.png">
+
+_Figure 4: The plot of the distribution of counts for BH (green) and Serum (blue), using HTSeq_
+
+As it's possible to observe the distribution of the counts varies mainly from 0 to 400 000. However, it varies more in the higher GeneID (up to 1 000 000). Which is an indication that the genes are differently expressed. It's difficult to tell if all of the genes are expressed or not, and it's not impossible that the RNA sequencing missed a specific RNA sequence.
+
+## DESeq
+
 
  
 
