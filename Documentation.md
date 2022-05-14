@@ -66,6 +66,7 @@ As it's possible to observe the distribution of the counts varies mainly from 0 
 ## DESeq
 
 
+
  
 
 
