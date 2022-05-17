@@ -67,7 +67,7 @@ The read counting was performed with HtSeq.
 
 _Figure 4: The plot of the distribution of counts for BH (green) and Serum (blue), using HTSeq_
 
-As it's possible to observe the distribution of the counts varies mainly from 0 to 400 000. However, it varies more in the higher GeneID (up to 1 000 000). Which is an indication that the genes are differently expressed. It's difficult to tell if all of the genes are expressed or not, and it's not impossible that the RNA sequencing missed a specific RNA sequence.
+As it's possible to observe the distribution of the counts varies mainly from 0 to 400 000. However, it varies more in the higher GeneID (up to 1 000 000), which is an indication that the genes are differently expressed. It's difficult to tell if all of the genes are expressed or not, and it's not impossible that the RNA sequencing missed a specific RNA sequence.
 
 ## DESeq
 
@@ -75,7 +75,7 @@ As it's possible to observe the distribution of the counts varies mainly from 0 
 
 _Figure 5: Volcano plot of DeSeq_
 
-The volcano plot shows statistical significance (see figure 5), where the blue dots indicate a p-value lower than 0.05. These genes are statistically significant because it indicates strong evidence against the null hypothesis.
+The volcano plot shows statistical significance (see figure 5), where the blue dots indicate a p-value lower than 0.05. These genes are statistically significant because it indicates strong evidence against the null hypothesis. I choose BH as the reference, and therefore the positive upregulated genes for the genes in the serum are the ones to the most right (above 5 on the x-axis). Therefore those genes are probably very important for the bacteria. 
 
  
 
