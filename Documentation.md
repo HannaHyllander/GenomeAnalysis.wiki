@@ -45,7 +45,8 @@ For the structural and functional annotation, I used Prokka. The software could 
 
 # Synteny and homology search
 
-
+As it's possible to see in the Image
+kan vara dålig assembly, för det är många små bitar men i homologysearch.tab filen visar på att det är hög procent matchnig
 
 # Mapping
 
