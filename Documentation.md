@@ -37,7 +37,11 @@ In the file Efaecium.contigs.layout.tigInfo we get a list of the contigs, covera
 
 # Assembly evaluation
 
+## PacBio
+
 For the assembly evaluation, I used Quast, which gives statistical information. The reference genome was achieved from NCBI (https://www-ncbi-nlm-nih-gov.ezproxy.its.uu.se/assembly/GCF_001720945.1). Some statistics show that the alignment was pretty good because the NG50, according to the report.txt file, was 2763567. This is good because it's an indication of long contigs in the alignment and no fragmented alignment. Also, the genome fraction was 82.269% (the percentage of the aligned bases in the reference genome).
+
+## Illumina
 
 # Annotation
 
@@ -47,11 +51,11 @@ For the structural and functional annotation, I used Prokka. The software could 
 
 <img width="1199" alt="Screenshot 2022-05-17 at 13 38 19" src="https://user-images.githubusercontent.com/102215578/168802315-76ecd8dd-5dfa-4528-a324-342a8fa37bb9.png">
 
-To visualize the homology search I used ACT. For that, I used my reference genome file, that I took from NCBI, my blastn file (as the comparison file), and the contig.fasta file, which is the output from Canu. The red lines/segments are forward matches, ie the same sequence between the reference genome and the assembly, and the blue lines/segments are reverse matches (inversion). As it's possible to see in the act files I have a lot of small segments and some bigger ones (of both the forward and reverse match). The output of the blastn file (homologysearch.tab) shows that there is a high percent of matches. This could probably mean that I have done a bad assembly and therefore I don't get bigger segment in ACT and instead smaller.
+To visualize the homology search I used ACT. For that, I used my reference genome file, that I took from NCBI, my blastn file (as the comparison file), and the contig.fasta file, which is the output from Canu. The red lines/segments are forward matches, ie the same sequence between the reference genome and the assembly, and the blue lines/segments are reverse matches (inversion). As it's possible to see in the act files I have a lot of small segments and some bigger ones (of both the forward and reverse match). The output of the blastn file (homologysearch.tab) shows that there is a high percentage of matches. This could probably mean that I have done a bad assembly and therefore I don't get a bigger segment in the ACT and instead of smaller.
 
 # Mapping
 
-To map the RNA-Seq reads I used BWA. I did the analysis for two different types of the environment; BH and serum. 
+To map the RNA-Seq reads I used BWA. I did the analysis for two different types of the environment; BH and serum. Mapping is important to be able to identify the location of genes and the distance on a chromosome. And for this project, it's important to be able to count the distribution of the genes for BH and serum. 
 
 # Differential Expression
 
