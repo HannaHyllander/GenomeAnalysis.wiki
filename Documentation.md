@@ -45,8 +45,9 @@ For the structural and functional annotation, I used Prokka. The software could 
 
 # Synteny and homology search
 
-As it's possible to see in the Image
-kan vara dålig assembly, för det är många små bitar men i homologysearch.tab filen visar på att det är hög procent matchnig
+<img width="1199" alt="Screenshot 2022-05-17 at 13 38 19" src="https://user-images.githubusercontent.com/102215578/168802315-76ecd8dd-5dfa-4528-a324-342a8fa37bb9.png">
+
+To visualize the homology search I used ACT. For that, I used my reference genome file, that I took from NCBI, my blastn file (as the comparison file), and the contig.fasta file, which is the output from Canu. The red lines/segments are forward matches, ie the same sequence between the reference genome and the assembly, and the blue lines/segments are reverse matches (inversion). As it's possible to see in the act files I have a lot of small segments and some bigger ones (of both the forward and reverse match). The output of the blastn file (homologysearch.tab) shows that there is a high percent of matches. This could probably mean that I have done a bad assembly and therefore I don't get bigger segment in ACT and instead smaller.
 
 # Mapping
 
